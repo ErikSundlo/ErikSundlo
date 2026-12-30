@@ -1,6 +1,6 @@
 # Erik Sundlo
 
-Database Developer at Sopra Steria, with a focus on PostgreSQL, SQL and data engineering.
+Database Developer, with a focus on PostgreSQL, SQL and data engineering.
 
 ## Areas of expertise
 
